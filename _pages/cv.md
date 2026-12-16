@@ -57,6 +57,7 @@ Professional License
 
 Honors and awards
 ======
+* 2026  E3SM AI-in-Action Award (inaugural), Energy Exascale Earth System Model project, U.S. Department of Energy
 * 2018  PNNL Exceptional Contribution Program (ECP) Award
 * 2017	EBSD Best Award, Pacific Northwest National Laboratory
 * 2011	AEES Conference Travel Grant
