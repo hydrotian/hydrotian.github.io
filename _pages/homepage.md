@@ -7,6 +7,15 @@ redirect_from:
   - /home/
   - /home.html
 ---
+### Dec 2026
+- Attended AGU in San Francisco and gave an invited talk and two posters:
+  - Invited talk: [What Can We Safely Delegate? Grounding AI Agents in Earth System Research](../talks/7/12/2026-AGU_agents)
+  - Poster: [A Delta-Resolving River Framework in Earth System Model and Its Implications for Ocean Modeling](../talks/7/12/2026-AGU_delta)
+  - Poster: [Two Complementary Views of Water: Toward a Consistent Water Cycle Across Earth and Human System Models](../talks/7/12/2026-AGU_water)
+- Hoang's [paper on estimating reservoir outflow from satellite data](https://doi.org/10.1016/j.jhydrol.2026.136945) is online in Journal of Hydrology.
+- Chang's [unstructured Voronoi mesh framework paper](https://doi.org/10.1029/2025MS005442) is published in JAMES.
+- Also available as preprints: the [E3SM v3 regionally refined model overview](https://doi.org/10.22541/essoar.15009296/v1) led by Qi Tang, and a [review of river and lake geometry in hydrologic models](https://doi.org/10.22541/essoar.176805006.68588074/v1) led by Chang Liao.
+
 ### Jun 2026
 - Attended the E3SM all-hands meeting in Bethesda, MD. A wonderful week of science and reconnecting with the community.
 - Honored to receive the first **"AI in Action" award** for my work on applying large language models (LLMs) to E3SM development and analysis ([related paper](https://doi.org/10.5194/egusphere-2026-2237)).
